@@ -19,7 +19,7 @@ Example part output of libmobcore.so generated in this project:
 000000000001ae70 T Java_com_schuetz_rust_1android_1ios_MyRustStruct_do_1observe
 ```
 
-Here we see the functions `greet` and `observe` we declared in [lib.rs]()
+Here we see the functions `greet` and `observe` we declared in [lib.rs](https://github.com/i-schuetz/rust_android_ios/blob/master/src/lib.rs)
 
 You can do a quick check for a method using `grep`:
 
