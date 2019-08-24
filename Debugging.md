@@ -15,7 +15,7 @@ panic!("My message {}", parameter); // NOTE: This crashes the app!
 use std::io::Write;
 
 writeln!(std::io::stdout(), "My message");
-writeln!(std::io::stderr(), "My message with parameters: {}!", parameter);
+writeln!(std::io::stdout(), "My message with parameters: {}!", parameter);
 ```
 
 # Inspecting .so files
