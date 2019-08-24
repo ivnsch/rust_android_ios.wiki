@@ -1,6 +1,22 @@
 # Debugging Rust
 
+### Logging
+
+#### Android (Logcat)
+
 TODO
+
+```
+panic!("My message {}", parameter); // NOTE: This crashes the app!
+```
+
+#### iOS (to console)
+```
+use std::io::Write;
+
+writeln!(std::io::stdout(), "My message");
+writeln!(std::io::stderr(), "My message with parameters: {}!", parameter);
+```
 
 # Inspecting .so files
 
